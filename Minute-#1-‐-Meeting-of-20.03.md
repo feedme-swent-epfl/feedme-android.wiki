@@ -1,7 +1,12 @@
-Answer for coaches' email, Verify the setup, Assign remaining tasks, teams for different tasks, Project Backlogs, Fix CI
+# **Sprint 1, Meeting date 20.03.2024**
 
-----------
-Sprint 1, Meeting date 20.03.2024
+---
+## Preview of meeting discussion
+Answer coaches' email, Verify the setup, Assign remaining tasks, teams for different tasks, Project Backlogs, Fix CI
+
+---
+## Notes
+
 
 ---
 ## Mamoun
