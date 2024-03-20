@@ -1,1 +1,2 @@
 - Link to the **Figma** team page : https://www.figma.com/files/team/1351857435656398136
+- Collaborative development slides : https://moodle.epfl.ch/pluginfile.php/3324961/mod_resource/content/2/Wk3.2%20-%20Collaborative%20Software%20Development%20%28Spring%202024%29.pdf
