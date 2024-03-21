@@ -41,9 +41,13 @@ Tasks assigned, everyone's setup works as expected, collaborative workflow expla
 ---
 ## Omar
 - What did I work on ? 
+> Filled the Product Backlog on the SCRUM board with new draft tasks with the help Mamoun. Helped Florian fix some CI bugs.
 - What am I going to work on ? 
+> Help Florian and Sylvain fix the github secret problem
 - What issues are blocking me? 
+> None
 - Team decision on blockers 
+> None
 
 ---
 ## Ursula
