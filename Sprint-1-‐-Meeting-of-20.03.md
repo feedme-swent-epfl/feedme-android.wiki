@@ -33,9 +33,13 @@ Tasks assigned, everyone's setup works as expected, collaborative workflow expla
 ---
 ## Marwa
 - What did I work on ? 
+> Drafting a first interface look using 'Crazy 8' method with Jeanne and Ursula
 - What am I going to work on ? 
+> Deciding on a primary look / general graphic identity for the home and landing pages of the app
 - What issues are blocking me? 
+> None for now
 - Team decision on blockers 
+> RAS
 
 ---
 ## Omar
