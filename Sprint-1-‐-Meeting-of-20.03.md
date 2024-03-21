@@ -48,9 +48,13 @@ Tasks assigned, everyone's setup works as expected, collaborative workflow expla
 ---
 ## Ursula
 - What did I work on ? 
+> Did crazy 8 with Marwa and Jeanne in order to get a good idea of the main features of the application and how it might look like
 - What am I going to work on ? 
+> Creating a first draft of the look and graphics of the application
 - What issues are blocking me? 
+> None
 - Team decision on blockers 
+> None
 
 ---
 ## Jeanne
