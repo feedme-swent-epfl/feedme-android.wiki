@@ -22,9 +22,13 @@ Tasks assigned, everyone's setup works as expected, collaborative workflow expla
 ---
 ## Sylvain
 - What did I work on ? 
+> Setup Firebase, Setup Figma, worked en authentication and its coverage
 - What am I going to work on ? 
+> Talk about UI interface and doing research on how to use Firebase Barcode functionality 
 - What issues are blocking me? 
+> Issue with the github secret, web_client_id is not correctly generated in resource.
 - Team decision on blockers 
+> Expose the Id, talk to TA about it
 
 ---
 ## Marwa
