@@ -60,7 +60,7 @@ Tasks assigned, everyone's setup works as expected, collaborative workflow expla
 > I fixed the CI issue such the CI pass with Omar,
 > Worked on the auth, added LoginScreen composable
 - What am I going to work on ? 
-> Finishing the Auth, learning how to utilize backend for QR code scanning
+> Finishing the Auth, learning how to utilize backend function 
 - What issues are blocking me? 
 > Issue with the github secret, web_client_id is not correctly generated in resource.
 - Team decision on blockers 
