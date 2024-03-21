@@ -22,7 +22,7 @@ Tasks assigned, everyone's setup works as expected, collaborative workflow expla
 ---
 ## Sylvain
 - What did I work on ? 
-> Setup Firebase, Setup Figma, worked en authentication and its coverage
+> Setting up Firebase, Setting up Figma, Setting up the SCRUM board and worked on authentication and its coverage
 - What am I going to work on ? 
 > Talk about UI interface and doing research on how to use Firebase Barcode functionality 
 - What issues are blocking me? 
