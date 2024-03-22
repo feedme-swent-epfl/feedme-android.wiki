@@ -63,9 +63,13 @@ Tasks assigned, everyone's setup works as expected, collaborative workflow expla
 ---
 ## Jeanne
 - What did I work on ? 
+Worked on crazy 8 with Ursula and Marwa to start thinking about user flow and UI of the application. Worked also on the product Backlog with Omar and Mamoun.
 - What am I going to work on ? 
+Elaborate the first draft of the UI on figma.
 - What issues are blocking me? 
+None
 - Team decision on blockers 
+None
 
 ---
 ## Florian
