@@ -48,10 +48,10 @@
 
 ## User stories 
 
-As a user, I want to download a groceries list of ingredient that I need for a recipes.
-As a user, I want to download a groceries list of ingredient that I am missing for a recipes.
-As a user, I want to be able to filter recipes that based on some ingredients (vegan/vegeterian/halal...).
-As a user, I want to be able to filter recipes that based on phyiscal constraints (time/oven/pan...)
+- [ ] As a user, I want to download a groceries list of ingredient that I need for a recipes.
+- [ ] As a user, I want to download a groceries list of ingredient that I am missing for a recipes.
+- [ ] As a user, I want to be able to filter recipes that based on some ingredients (vegan/vegeterian/halal...).
+- [ ] As a user, I want to be able to filter recipes that based on phyiscal constraints (time/oven/pan...)
 
 ## Tasks  
 
