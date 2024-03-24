@@ -13,13 +13,15 @@
 
 ## Tasks  
 
-* Implements text recognition in the app.
-* ...
+- [ ] Implement a place to manually enter ingredients.
+- [ ] Implement object recognition in the app.
+- [ ] Implement text recognition in the app.
+- [ ] Be able to add unrecognized barcodes in the database.
 
 ***
 # Epic 2 
 
-**As a user, I want to have a public/private profile and interact with other users profile.**
+**As a user, I want to have a public/private profile and interact with other users profiles.**
 
 ## User Stories : 
 
@@ -30,6 +32,12 @@
 * As a user, I want a personalized feed of content from users I'm interested in.
 
 ## Tasks  
+- [ ] Create a "Following" button on the user profile page and a list of followers in the Database.
+- [ ] Implement interface to create/upload a recipe to user's profile on the user profile page.
+- [ ] Find a template for all recipes, to easily add them to the database and filter recipes.
+- [ ] Create a grading scale, so when users view a recipe they can grade it
+- [ ] Fetch user's followers and their recipe list
+- [ ] Fetch top recipes
 
 
 ***
