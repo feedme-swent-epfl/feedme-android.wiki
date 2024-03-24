@@ -44,16 +44,19 @@
 
 # Epic 3
 
-**As a user, I want to generate a recipe based on the ingredients I inputed and the filters I applied.**
+**As a user, I want to generate a recipe based on the ingredients I inputed**
 
 ## User stories 
 
-- [ ] As a user, I want to download a groceries list of ingredient that I need for a recipes.
-- [ ] As a user, I want to download a groceries list of ingredient that I am missing for a recipes.
-- [ ] As a user, I want to be able to filter recipes that based on some ingredients (vegan/vegeterian/halal...).
-- [ ] As a user, I want to be able to filter recipes that based on phyiscal constraints (time/oven/pan...)
+* As a user, I want to download a groceries list of ingredient that I need for a recipes.
+* As a user, I want to download a groceries list of ingredient that I am missing for a recipes.
+* As a user, I want to be able to filter recipes that based on some ingredients (vegan/vegeterian/halal...).
+* As a user, I want to be able to filter recipes that based on phyiscal constraints (time/oven/pan...)
 
 ## Tasks  
+- [ ] Create button to download ingredients of a recipe
+- [ ] Create button to download missing ingredients to bake a recipe
+- [ ] Fetch recipe based on the ingredients 
 
 
 ***
@@ -71,6 +74,7 @@
 * As a user, I want the option to filter recipes by budget, cooking difficulty and dietary preferences.
 
 ## Tasks
+- [ ] Create UI to filter out recipe based on user's need
 
 ***
 
@@ -83,6 +87,8 @@
 As a user, I want to access preiously saved recipes without internet connexion.
 
 ## Tasks  
+- [ ] Create 'Offline' button on the recipe view
+- [ ] Create a place to view Offline recipes
 
 
 ***
