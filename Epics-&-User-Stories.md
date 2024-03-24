@@ -50,8 +50,7 @@
 
 * As a user, I want to download a groceries list of ingredient that I need for a recipes.
 * As a user, I want to download a groceries list of ingredient that I am missing for a recipes.
-* As a user, I want to be able to filter recipes that based on some ingredients (vegan/vegeterian/halal...).
-* As a user, I want to be able to filter recipes that based on phyiscal constraints (time/oven/pan...)
+* As a user, I want recipes recommendations that incorporate additional ingredients I need to purchase.
 
 ## Tasks  
 - [ ] Create button to download ingredients of a recipe
@@ -67,11 +66,11 @@
 
 ## User Stories 
 
-* As a user, I want to have suggestion of recipes containing strictly the ingredients i already have.
-* As a user, I want recipes recommendations that incorporate additional ingredients I need to purchase.
 * As a user, I want suggestions of certain types of food (vegan, vegeterian, country-specific, etc).
 * As a user, I want health and nutritional informations about recipes.
 * As a user, I want the option to filter recipes by budget, cooking difficulty and dietary preferences.
+* As a user, I want to be able to filter recipes that based on phyiscal constraints (time/oven/pan...).
+
 
 ## Tasks
 - [ ] Create UI to filter out recipe based on user's need
@@ -85,7 +84,8 @@
 ## User Stories 
 
 As a user, I want to access preiously saved recipes without internet connexion.
-
+As a user, I want to chose which recipes I can view offline.
+As a user, I want to be able to
 ## Tasks  
 - [ ] Create 'Offline' button on the recipe view
 - [ ] Create a place to view Offline recipes
