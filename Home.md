@@ -5,4 +5,5 @@ You will find here multiples resources among which minutes from our meetings and
 - [[Minutes Template]]
 - [[List of minutes]]
 - [[Resources and links]]
-- [[[Epics & User Stories]]
+- [[Epics & User Stories]]
+- [[User Flows]]
