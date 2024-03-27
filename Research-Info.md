@@ -3,3 +3,7 @@
 
 
 # Online recipes scrapping
+
+
+
+# Google ML Kit
