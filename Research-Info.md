@@ -1,5 +1,5 @@
 # Camera sensor - Android device
-These are also available on the [https://www.notion.so/mriwa/Backend-Sensor-5922beb3c12845aaad71742e088e4ca9](Notion)
+These are also available on the [Notion](https://www.notion.so/mriwa/Backend-Sensor-5922beb3c12845aaad71742e088e4ca9)
 ## Android Camera API:
 
 We have to choose between Camera2 and CameraX API, the latter is better.
