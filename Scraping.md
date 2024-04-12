@@ -40,8 +40,8 @@ Web scraping is a powerful technique for data collection and analysis but requir
 
 </aside>
 
-We thus need to make sure, when we want to scrape websites, to check their **`robots.txt`** file !
 
+We thus need to make sure, when we want to scrape websites, to check their **`robots.txt`** file !
 A more complete description of web scraping can be found in this [[PDF textbook](https://www.diva-portal.org/smash/get/diva2:1468583/FULLTEXT01.pdf)](https://www.diva-portal.org/smash/get/diva2:1468583/FULLTEXT01.pdf) from KTH. 
 
 ### Scraping recipe websites
