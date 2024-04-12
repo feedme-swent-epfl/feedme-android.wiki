@@ -1,7 +1,7 @@
 ### Introduction
 
 GPT4’s definition of scraping : 
-
+---
 <aside>
 💡 Scraping, often referred to as web scraping, is the process of using a program or algorithm to extract and process large amounts of data from the web. Whether you're pulling data from web pages, files, or services, the aim is to automate the collection of data that would otherwise require manual retrieval. Here's a rundown of how it typically works:
 
@@ -39,7 +39,7 @@ It's important to note that web scraping sits in a grey area legally and ethical
 Web scraping is a powerful technique for data collection and analysis but requires careful consideration of legal, ethical, and technical challenges.
 
 </aside>
-
+---
 
 We thus need to make sure, when we want to scrape websites, to check their **`robots.txt`** file !
 A more complete description of web scraping can be found in this [[PDF textbook](https://www.diva-portal.org/smash/get/diva2:1468583/FULLTEXT01.pdf)](https://www.diva-portal.org/smash/get/diva2:1468583/FULLTEXT01.pdf) from KTH. 
