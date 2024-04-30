@@ -19,3 +19,4 @@
 * As a user, I want to see a list of the people I am following, enabling me to keep track of my connections and interests within the app.
 * As a user, I want to see all the recipes I have posted on my account page, allowing me to easily access and manage my shared content.
 * As a user, I want to see all the comments I have posted on my account page ??????????, providing me with a convenient way to review and manage my interactions within the app.
+* As a user, I want to scan barcodes of products and ingredients using my phone camera, enabling me to quickly gather information and make informed decisions while shopping or cooking.
