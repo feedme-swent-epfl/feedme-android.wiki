@@ -32,7 +32,7 @@
 * As a user, I want to see suggestions of recipes on the landing page for quick inspiration and easy access to new meal ideas.
 * As a user, I want to click on a recipe to access detailed instructions on how to prepare it, facilitating my cooking process and ensuring I can  follow the recipe accurately.
 
-## Epic 2: As a user, I want to interact with other profiles and manage the privacy of my own.
+## Epic 2: As a user, I want to interact with other profiles and manage it myself.
 
 * As a user, I want to log in to the app using my Google account for seamless access and convenience.
 * As a user, I want to use the camera to identify text, enabling me to quickly capture and utilize information from various sources with ease.
