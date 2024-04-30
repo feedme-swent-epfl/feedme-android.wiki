@@ -27,15 +27,15 @@
 
 * As a user, I want to be able to scan barcodes using the phone's camera.
 * As a user, I want the ability to manually enter ingredients through a catalog in case the other methods are not available or accurate.
-* As a user, I want other users to be able to rate and comment on my uploaded recipes, providing feedback.
-* As a user, I want to be able to follow other users to stay updated on their new recipe uploads.
 * As a user, I want to see suggestions of recipes on the landing page for quick inspiration and easy access to new meal ideas.
 * As a user, I want to click on a recipe to access detailed instructions on how to prepare it, facilitating my cooking process and ensuring I can  follow the recipe accurately.
+* As a user, I want to use the camera to identify text, enabling me to quickly capture and utilize information from various sources with ease.
 
 ## Epic 2: As a user, I want to interact with other profiles and manage it myself.
 
+* As a user, I want to be able to follow other users to stay updated on their new recipe uploads.
+* As a user, I want other users to be able to rate and comment on my uploaded recipes, providing feedback.
 * As a user, I want to log in to the app using my Google account for seamless access and convenience.
-* As a user, I want to use the camera to identify text, enabling me to quickly capture and utilize information from various sources with ease.
 * As a user, I want to take pictures and store them in the gallery, allowing me to easily capture and organize visual content for future reference or sharing.
 * As a user, I want to be able to edit my profile information, ensuring that I can keep my account details up to date and accurate.
 * As a user, I want to see a list of followers, allowing me to know who is following me and engage with them accordingly.
