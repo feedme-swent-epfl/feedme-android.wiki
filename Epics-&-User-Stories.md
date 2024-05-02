@@ -11,47 +11,56 @@
 
 ### Tasks  
 
-- [ ] Implement a place to manually enter ingredients.
-- [ ] Implement object recognition in the app.
-- [ ] Implement text recognition in the app.
+- ✅ Implement the camera and be able to take pictures
+- ✅ Implement Google ML kit
+- ✅ Implement a place to manually enter ingredients.
+- ✅ Implement Text recognition in the app.
+- [ ] Implement Barcode recognition in the app.
+- [ ] Implement Object recognition in the app.
 - [ ] Be able to add unrecognized barcodes in the database.
 
 ***
-# Epic 2 - **As a user, I want a public/private profile and interact with other profiles.**
+# Epic 2 - **As a user, I want a perzonalized profile and be able to befriend other profiles.**
 
 ### User Stories : 
 
-* As a user, I want to see recipes suggestion and top recipes of the moment.
-* As a user, I want to be able to upload and share my personal recipes to the app.
-* As a user, I want other users to be able to rate and comment on my uploaded recipes, providing feedback.
-* As a user, I want to be able to follow other users to stay updated on their new recipe uploads
-* As a user, I want a personalized feed of content from users I'm interested in.
+* As a user, I want to modifiy the descirption and my username of my profile.
+* As a user, I want to be able to upload and a picture to my profile.
+* As a user, I want to be able to create a profile.
+* As a user, I want to be able to delete a profile.
+* As a user, I want to be able to follow or unfollow other users.
+* As a user, I want to be able to find my friends with the search bar.
 
 ### Tasks  
-- [ ] Create a "Following" button on the user profile page and a list of followers in the Database.
-- [ ] Implement interface to create/upload a recipe to user's profile on the user profile page.
-- [ ] Find a template for all recipes, to easily add them to the database and filter recipes.
-- [ ] Create a grading scale, so when users view a recipe they can grade it
-- [ ] Fetch user's followers and their recipe list
-- [ ] Fetch top recipes
+- ✅ Implement a "Following" button on the user profile page when viewing a profile.
+- ✅ Implement the display to view the followers and following of a user.
+- ✅ Implement follwer and unfollow interaction.
+- ✅ When clicking on a profile in the follower list display follower's profile.
+- [ ] Create welcome interface that brings you to a create account page.
+- [ ] Create a delete account button in the setting page.
+- [ ] Implement search bar to find accounts of other user.
 
 
 ***
 
-# Epic 3 - **As a user, I want to generate a recipe based on the ingredients I inputed**
+# Epic 3 - **As a user, I want to create and interact with recipe**
 
 ### User stories 
 
-* As a user, I want to download a groceries list of ingredient that I need for a recipes.
-* As a user, I want to download a groceries list of ingredient that I am missing for a recipes.
-* As a user, I want recipes recommendations that incorporate additional ingredients I need to purchase.
-* As a user, I want to have suggestion of recipes containing strictly the ingredients I already have.
-* As a user, I want recipes recommendations that incorporate additional ingredients I need to purchase.
+* As a user, I want to add a recipe to my profile.
+* As a user, I want to be able to view and comment on a recipe.
+* As a user, I want to be able to save a recipe.
+* As a user, I want to be able to view all my comments on my profile.
+* As a user, I want to be able to edit a recipe on my profile page recipe.
+* As a user, I want to be able to delete a recipe on my profile page recipe.
 
 ### Tasks  
-- [ ] Create button to download ingredients of a recipe
-- [ ] Create button to download missing ingredients to bake a recipe
-- [ ] Fetch recipe's based on the ingredients and filters the user gave.
+- ✅ Implement the UI to view a full recipe.
+- [ ] Implement the thumbnail of the recipe.
+- [ ] Implement button to add recipe to profile page.
+- [ ] Implement button to comment on recipe.
+- [ ] Implement button to save the recipe.
+
 
 
 ***
