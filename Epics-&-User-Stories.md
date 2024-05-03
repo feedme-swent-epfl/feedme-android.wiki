@@ -36,8 +36,8 @@
 - ✅ Implement the display to view the followers and following of a user.
 - ✅ Implement follwer and unfollow interaction.
 - ✅ When clicking on a profile in the follower list display follower's profile.
-- [ ] Create welcome interface that brings you to a create account page.
-- [ ] Create a delete account button in the setting page.
+- ✅ Create welcome interface that brings you to a create account page.
+- ✅ Create a delete account button in the setting page.
 - [ ] Implement search bar to find accounts of other user.
 
 
