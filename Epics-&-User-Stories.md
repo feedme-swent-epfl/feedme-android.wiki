@@ -15,7 +15,7 @@
 - ✅ Implement Google ML kit
 - ✅ Implement a place to manually enter ingredients.
 - ✅ Implement Text recognition in the app.
-- [ ] Implement Barcode recognition in the app.
+- ✅ Implement Barcode recognition in the app.
 - [ ] Implement Object recognition in the app.
 - [ ] Be able to add unrecognized barcodes in the database.
 
@@ -38,7 +38,6 @@
 - ✅ When clicking on a profile in the follower list display follower's profile.
 - ✅ Create welcome interface that brings you to a create account page.
 - ✅ Create a delete account button in the setting page.
-- [ ] Implement search bar to find accounts of other user.
 
 
 ***
@@ -56,7 +55,7 @@
 
 ### Tasks  
 - ✅ Implement the UI to view a full recipe.
-- [ ] Implement the thumbnail of the recipe.
+- ✅ Implement the thumbnail of the recipe.
 - [ ] Implement button to add recipe to profile page.
 - [ ] Implement button to comment on recipe.
 - [ ] Implement button to save the recipe.
