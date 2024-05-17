@@ -4,7 +4,6 @@
 
 * As a user, I want to be able to scan barcodes using the phone's camera.
 * As a user, I want the option to take a picture of a receipt and have the app extract the ingredients from it.
-* As a user, I want to be able to take a picture of handwritten ingredient lists and have the app recognize and input the ingredients.
 * As a user, I want to be able to recognise ingredients just through my phone's camera.
 * As a user, I want the ability to manually enter ingredients through a catalog in case the other methods are not available or accurate.
 * As a user, I want to be able to request the addition of ingredients to the app's database if I cannot find a certain ingredient.
@@ -16,8 +15,7 @@
 - ✅ Implement a place to manually enter ingredients.
 - ✅ Implement Text recognition in the app.
 - ✅ Implement Barcode recognition in the app.
-- [ ] Implement Object recognition in the app.
-- [ ] Be able to add unrecognized barcodes in the database.
+- [ ] Be able to add unrecognized ingredients in the database.
 
 ***
 # Epic 2 - **As a user, I want a perzonalized profile and be able to befriend other profiles.**
@@ -68,10 +66,11 @@
 
 ### User Stories 
 
-* As a user, I want suggestions of certain types of food (vegan, vegeterian, country-specific, etc).
-* As a user, I want the option to filter recipes by budget, cooking difficulty and dietary preferences.
-* As a user, I want to be able to filter recipes that based on phyiscal constraints (time/oven/pan...).
-* As a user, I want recipes to have a certain amount of nutrients.
+* As a user, I want to generate a recipe based on the ingredients I added.
+* As a user, I want to ahve top rceipe of the moment on my landing page.
+* As a user, I want to be able to search recipe through the app (using a search bar).
+* As a user, I want to be able to search other people profiles through the app (using a search bar).
+* As a user, I
 
 
 ### Tasks
@@ -87,18 +86,12 @@
 * As a user, I want to access preiously saved recipes without internet connexion.
 * As a user, I want to chose which recipes I can view offline.
 * As a user, I want to be able to be able to precreate a recipe and it automatically post it when I go back online.
+* As a user, I want to be able to access ingredients I recently added to the app, through a fridge button.
 
 ### Tasks  
 
-- [ ] Create 'Offline' button on the recipe view.
-- [ ] Create a place to view Offline recipes.
-- [ ] Keep the create button and save them on internal storage till back online.
+- [ ] All bookmarks button to save recipe, save the recipe offline.
+- [ ] User can access all its saved recipe on a specific page.
+- [ ] Recipe creation can be delayed until back online.
+- [ ] Implemnet the fridge button.
 
-
-
-***
-
-# Optionnal features 
-
-* _As a user, I want the app to provide maps of nearby shops based on my GPS location, making it easier to find ingredients locally._
-* _As a user, I want the app to support multiple languages so that I can use it in my preferred language._
