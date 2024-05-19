@@ -55,8 +55,8 @@
 - ✅ Implement the UI to view a full recipe.
 - ✅ Implement the thumbnail of the recipe.
 - [ ] Implement button to add recipe to profile page.
-- [ ] Implement button to comment on recipe.
-- [ ] Implement button to save the recipe.
+- ✅ Implement button to comment on recipe.
+- ✅ Implement button to save the recipe.
 
 
 
@@ -90,8 +90,8 @@
 
 ### Tasks  
 
-- [ ] All bookmarks button to save recipe, save the recipe offline.
-- [ ] User can access all its saved recipe on a specific page.
+- ✅ All bookmarks button to save recipe, save the recipe offline.
+- ✅ User can access all its saved recipe on a specific page.
 - [ ] Recipe creation can be delayed until back online.
 - [ ] Implemnet the fridge button.
 
