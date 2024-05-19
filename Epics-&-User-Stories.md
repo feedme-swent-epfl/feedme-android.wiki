@@ -15,7 +15,7 @@
 - ✅ Implement a place to manually enter ingredients.
 - ✅ Implement Text recognition in the app.
 - ✅ Implement Barcode recognition in the app.
-- [ ] Be able to add unrecognized ingredients in the database.
+- ✅ Be able to add unrecognized ingredients in the database.
 
 ***
 # Epic 2 - **As a user, I want a perzonalized profile and be able to befriend other profiles.**
